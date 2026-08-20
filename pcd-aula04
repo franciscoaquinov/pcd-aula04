@@ -1,0 +1,413 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN8GuammMiNjHIlkI7ER0cL",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/franciscoaquinov/pcd-aula04/blob/main/pcd-aula04\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nota = float (input(\"Digite o valor: \"))\n",
+        "if nota < 60:\n",
+        "  print (\"Sua nota {} foi insuficiente! \".format(nota))\n",
+        "else:\n",
+        "  print (\"Sua nota {} foi suficiente \".format(nota))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "BLq7cppEM23q",
+        "outputId": "f8d9bf45-64ad-49f3-ae67-0c85c14a4c12"
+      },
+      "execution_count": 13,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite o valor: 69\n",
+            "Sua nota 69.0 foi suficiente \n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nota = float (input(\"Digite o valor: \"))\n",
+        "if nota < 60:\n",
+        "  print (\"Sua nota {} foi insuficiente! \".format(nota))\n",
+        "elif nota < 75:\n",
+        "  print (\"Sua nota {} foi C! \".format(nota))\n",
+        "elif nota < 90:\n",
+        "  print (\"Sua nota {} foi B! \".format(nota))\n",
+        "else:\n",
+        "  print (\"Sua nota {} foi A! \".format(nota))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "7IqtPLk_PVHR",
+        "outputId": "c4d4fa48-a16c-4970-bc82-1f658ee80a12"
+      },
+      "execution_count": 29,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite o valor: 60\n",
+            "Sua nota 60.0 foi C! \n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "senha = \"1234\"\n",
+        "digitado = \" \"\n",
+        "\n",
+        "while (digitado != senha):\n",
+        "  digitado = input(\"Digite a senha: \")\n",
+        "  if digitado == senha:\n",
+        "    print(\"Acesso liberado\")\n",
+        "  else:\n",
+        "    print(\"Senha incorreta. Tente novamente.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "FSIR9LuuTeZa",
+        "outputId": "db8701fb-eb15-4b82-b711-85304fe5b924"
+      },
+      "execution_count": 35,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite a senha: 1234\n",
+            "Acesso liberado\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(1, 10, 1):\n",
+        "  print (i)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "mWMoCXj3V0MX",
+        "outputId": "850779f9-d66a-4562-bb34-f6374874f5a4"
+      },
+      "execution_count": 47,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n",
+            "5\n",
+            "6\n",
+            "7\n",
+            "8\n",
+            "9\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(20, 10, -1):\n",
+        "  print (i)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "QiLbGw5vWznY",
+        "outputId": "809d0ec0-d3a9-4f62-a531-273685e5b384"
+      },
+      "execution_count": 58,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "20\n",
+            "19\n",
+            "18\n",
+            "17\n",
+            "16\n",
+            "15\n",
+            "14\n",
+            "13\n",
+            "12\n",
+            "11\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "notas_provas = [9, 6.5, 3.4, 8.5]\n",
+        "soma = 0\n",
+        "for nota in notas_provas:\n",
+        "  soma = soma + nota\n",
+        "\n",
+        "média = soma / 4\n",
+        "\n",
+        "print('Média = ', média)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TcWSHsHiaGjb",
+        "outputId": "a0db1813-b249-4687-a07f-2296d2406d5c"
+      },
+      "execution_count": 61,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Média =  6.85\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def hello():\n",
+        "  print (\"Olá Mundo!!!\")\n",
+        "\n",
+        "hello()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DlCsBMnfbj94",
+        "outputId": "75a35c92-87df-4ed2-efc0-6df556088731"
+      },
+      "execution_count": 63,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Olá Mundo!!!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import math\n",
+        "print (\"O valor de pi é {:3.9f}.\".format(math.pi))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "65PegLqpnv4Y",
+        "outputId": "3733b6d3-381b-4eab-f3b9-cb17bab51ae2"
+      },
+      "execution_count": 65,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "O valor de pi é 3.141592654.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "numero = int(input(\"Digite um numero: \"))\n",
+        "\n",
+        "eh_primo = True\n",
+        "\n",
+        "if numero == 0 or numero == 1:\n",
+        "    eh_primo = False\n",
+        "elif numero == 2:\n",
+        "    eh_primo = True\n",
+        "elif numero % 2 == 0:\n",
+        "    eh_primo = False\n",
+        "else:\n",
+        "\n",
+        "    i = 3\n",
+        "    while i <= numero:\n",
+        "        if i != numero and numero % i == 0:\n",
+        "            eh_primo = False\n",
+        "            break\n",
+        "        i += 2\n",
+        "\n",
+        "if eh_primo:\n",
+        "    print(f\"{numero} e primo.\")\n",
+        "else:\n",
+        "    print(f\"{numero} nao e primo.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pbHOazKBtI2o",
+        "outputId": "91365d36-1f5b-467a-81fb-024531aa7d61"
+      },
+      "execution_count": 72,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite um numero: 5\n",
+            "5 e primo.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def eh_primo(numero):\n",
+        "    \"\"\"Verifica se um numero e primo, seguindo a mesma logica do exercicio anterior.\"\"\"\n",
+        "    if numero == 0 or numero == 1:\n",
+        "        return False\n",
+        "    if numero == 2:\n",
+        "        return True\n",
+        "    if numero % 2 == 0:\n",
+        "        return False\n",
+        "\n",
+        "    i = 3\n",
+        "    while i <= numero:\n",
+        "        if i != numero and numero % i == 0:\n",
+        "            return False\n",
+        "        i += 2\n",
+        "    return True\n",
+        "\n",
+        "\n",
+        "quantidade = int(input(\"Digite a quantidade de numeros primos desejada: \"))\n",
+        "\n",
+        "print(f\"Os {quantidade} primeiros numeros primos sao:\")\n",
+        "\n",
+        "encontrados = 0\n",
+        "candidato = 0\n",
+        "primos = []\n",
+        "\n",
+        "while encontrados < quantidade:\n",
+        "    if eh_primo(candidato):\n",
+        "        primos.append(candidato)\n",
+        "        encontrados += 1\n",
+        "    candidato += 1\n",
+        "\n",
+        "print(*primos)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5leIYbDatYjC",
+        "outputId": "22569013-623d-4128-a67b-fd9a1f0fd0de"
+      },
+      "execution_count": 73,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite a quantidade de numeros primos desejada: 10\n",
+            "Os 10 primeiros numeros primos sao:\n",
+            "2 3 5 7 11 13 17 19 23 29\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import math\n",
+        "\n",
+        "n = float(input(\"Digite um numero para calcular a raiz quadrada: \"))\n",
+        "\n",
+        "b = n\n",
+        "p = (b + (n / b)) / 2\n",
+        "diferenca = abs(n - (p * p))\n",
+        "\n",
+        "while diferenca >= 0.0001:\n",
+        "    b = p\n",
+        "    p = (b + (n / b)) / 2\n",
+        "    diferenca = abs(n - (p * p))\n",
+        "\n",
+        "print(f\"Raiz quadrada pelo metodo de Newton: {p}\")\n",
+        "print(f\"Raiz quadrada pela funcao sqrt(): {math.sqrt(n)}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TvTh5eaJtbt5",
+        "outputId": "d351065a-b978-4aeb-93eb-30e2995f713b"
+      },
+      "execution_count": 75,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite um numero para calcular a raiz quadrada: 25\n",
+            "Raiz quadrada pelo metodo de Newton: 5.000000000053722\n",
+            "Raiz quadrada pela funcao sqrt(): 5.0\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
